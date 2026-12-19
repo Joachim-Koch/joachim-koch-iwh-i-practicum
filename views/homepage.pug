@@ -1,0 +1,23 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title= title
+    link(rel="stylesheet" href="/css/style.css")
+  body
+    main.container
+      h1 Pets Custom Object
+      a.button(href="/update-cobj") Add / Update this table
+      table
+        thead
+          tr
+            th Name
+            th Pet Type
+            th Pet Gender
+        tbody
+          each pet in records
+            tr
+              td= pet.properties.name || ''
+              td= pet.properties.pet_type || ''
+              td= pet.properties.pet_gender || ''
