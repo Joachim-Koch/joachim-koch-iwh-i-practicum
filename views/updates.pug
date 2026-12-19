@@ -1,0 +1,23 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title= title
+    link(rel="stylesheet" href="/css/style.css")
+  body
+    main.container
+      h1 Add a New Pet
+      form(action="/update-cobj" method="POST")
+        div.field
+          label(for="name") Name
+          input#name(type="text" name="name" required)
+        div.field
+          label(for="pet_type") Pet Type
+          input#pet_type(type="text" name="pet_type" required)
+        div.field
+          label(for="pet_gender") Pet Gender
+          input#pet_gender(type="text" name="pet_gender" required)
+        button(type="submit") Submit
+      p
+        a(href="/") Return to the homepage
